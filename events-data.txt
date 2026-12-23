@@ -1,5 +1,22 @@
 window.CEHN2T_EVENTS = [
   {
+    "id": "claude-up-2026",
+    "title": "Claude : Initiation à l’usage responsable de l’intelligence artificielle",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "place": "Université Populaire du Rhin",
+    "location": "Mulhouse · France",
+    "type": "Atelier",
+    "description": "Atelier citoyen consacré à Claude et à l’usage responsable de l’intelligence artificielle, réalisé le 11 décembre 2026 à Mulhouse.",
+    "tags": [
+      "Claude",
+      "IA responsable",
+      "Formation citoyenne"
+    ],
+    "visual": "photo",
+    "image": "https://images.pexels.com/photos/3184436/pexels-photo-3184436.jpeg?auto=compress&cs=tinysrgb&w=900"
+  },
+  {
     "id": "chatgpt-up-2026",
     "title": "Atelier ChatGPT — Initiation à l’usage responsable de l’IA",
     "start": "2026-09-04",
