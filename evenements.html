@@ -328,24 +328,35 @@
           "@type": "ListItem",
           "position": 1,
           "item": {
-            "@id": "https://cehn2t.fr/evenements#atelier-chatgpt-2026"
+            "@id": "https://cehn2t.fr/evenements#aipdp-2027"
           }
         },
         {
           "@type": "ListItem",
           "position": 2,
           "item": {
-            "@id": "https://cehn2t.fr/evenements#jre-riiclas-2026"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "item": {
-            "@id": "https://cehn2t.fr/evenements#aipdp-2027"
+            "@id": "https://cehn2t.fr/evenements#chatgpt-up-2027"
           }
         }
       ]
+    },
+    {
+      "@type": "Event",
+      "@id": "https://cehn2t.fr/evenements#chatgpt-up-2027",
+      "name": "ChatGPT : Initiation à l’usage responsable de l’intelligence artificielle",
+      "startDate": "2027-09-03T18:00:00+02:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "description": "L’atelier a été retenu dans la programmation de la saison 2027–2028 de l’Université Populaire du Rhin. Il est prévu le vendredi 3 septembre 2027 à 18 h à Mulhouse, sous réserve de la disponibilité d’une salle adaptée. La confirmation définitive du lieu sera communiquée ultérieurement.",
+      "location": {
+        "@type": "Place",
+        "name": "Mulhouse (salle à confirmer)",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Mulhouse",
+          "addressCountry": "FR"
+        }
+      },
+      "url": "https://cehn2t.fr/evenements#chatgpt-up-2027"
     }
   ]
 }
@@ -1494,6 +1505,24 @@ window.CEHN2T_EVENTS_FALLBACK = [
       "Québec",
       "En ligne"
     ]
+  },
+  {
+    "id": "chatgpt-up-2027",
+    "title": "ChatGPT : Initiation à l’usage responsable de l’intelligence artificielle",
+    "start": "2027-09-03",
+    "end": "2027-09-03",
+    "place": "Université Populaire du Rhin · 18 h · salle à confirmer",
+    "location": "Mulhouse · France",
+    "type": "Atelier · sous réserve de salle",
+    "description": "L’atelier a été retenu dans la programmation de la saison 2027–2028 de l’Université Populaire du Rhin. Il est prévu le vendredi 3 septembre 2027 à 18 h à Mulhouse, sous réserve de la disponibilité d’une salle adaptée. La confirmation définitive du lieu sera communiquée ultérieurement.",
+    "tags": [
+      "ChatGPT",
+      "IA responsable",
+      "Atelier",
+      "Mulhouse"
+    ],
+    "visual": "photo",
+    "image": "https://images.pexels.com/photos/3184436/pexels-photo-3184436.jpeg?auto=compress&cs=tinysrgb&w=900"
   }
 ];
 </script>
@@ -1546,7 +1575,7 @@ window.CEHN2T_EVENTS_FALLBACK = [
     futureRoot.innerHTML = events.length ? events.map(event => {
       const bits = dateBits(event);
       return `
-      <details class="future-event" data-start="${event.start}" data-end="${event.end}">
+      <details class="future-event" id="${esc(event.id)}" data-start="${event.start}" data-end="${event.end}">
         <summary>
           <div class="datebox">
             <strong>${bits.day}</strong>

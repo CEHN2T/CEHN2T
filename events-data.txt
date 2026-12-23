@@ -108,5 +108,23 @@ window.CEHN2T_EVENTS = [
       "Québec",
       "En ligne"
     ]
+  },
+  {
+    "id": "chatgpt-up-2027",
+    "title": "ChatGPT : Initiation à l’usage responsable de l’intelligence artificielle",
+    "start": "2027-09-03",
+    "end": "2027-09-03",
+    "place": "Université Populaire du Rhin · 18 h · salle à confirmer",
+    "location": "Mulhouse · France",
+    "type": "Atelier · sous réserve de salle",
+    "description": "L’atelier a été retenu dans la programmation de la saison 2027–2028 de l’Université Populaire du Rhin. Il est prévu le vendredi 3 septembre 2027 à 18 h à Mulhouse, sous réserve de la disponibilité d’une salle adaptée. La confirmation définitive du lieu sera communiquée ultérieurement.",
+    "tags": [
+      "ChatGPT",
+      "IA responsable",
+      "Atelier",
+      "Mulhouse"
+    ],
+    "visual": "photo",
+    "image": "https://images.pexels.com/photos/3184436/pexels-photo-3184436.jpeg?auto=compress&cs=tinysrgb&w=900"
   }
 ];
