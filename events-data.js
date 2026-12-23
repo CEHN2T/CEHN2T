@@ -117,7 +117,7 @@ window.CEHN2T_EVENTS = [
     "place": "Université Populaire du Rhin · 18 h · salle à confirmer",
     "location": "Mulhouse · France",
     "type": "Atelier · sous réserve de salle",
-    "description": "L’atelier a été retenu dans la programmation de la saison 2027–2028 de l’Université Populaire du Rhin. Il est prévu le vendredi 3 septembre 2027 à 18 h à Mulhouse, sous réserve de la disponibilité d’une salle adaptée. La confirmation définitive du lieu sera communiquée ultérieurement.",
+    "description": "L’atelier a été retenu dans la programmation de la saison 2027–2028 de l’Université Populaire du Rhin. Il est prévu le vendredi 3 septembre 2027 à 18 h à Mulhouse, sous réserve de la disponibilité d’une salle adaptée.",
     "tags": [
       "ChatGPT",
       "IA responsable",
