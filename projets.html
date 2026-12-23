@@ -1287,6 +1287,23 @@ footer{background:linear-gradient(90deg,#062c58,#0b3d73);color:#fff;padding-top:
   text-decoration-thickness:2px;
 }
 
+
+/* Archivage annuel des actions terminées, sans duplication des cartes. */
+.project-year-summary{margin:0 0 16px;color:var(--muted)}
+.project-archive[hidden]{display:none}
+.project-archive{padding:30px 0 0;scroll-margin-top:100px}
+.project-archive h2{margin:0 0 8px;color:var(--blue);font-family:var(--serif);font-size:clamp(28px,3vw,35px);line-height:1.08}
+.project-archive>p:not(.eyebrow){margin:0 0 16px;color:var(--muted)}
+#archive-years{display:grid;gap:12px}
+.archive-year{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.archive-year>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px;cursor:pointer;color:var(--blue);font-size:16px;font-weight:700;min-height:48px}
+.archive-year>summary::-webkit-details-marker{display:none}
+.archive-year>summary::after{content:"+";font-size:22px;font-weight:400;line-height:1}
+.archive-year[open]>summary::after{content:"−"}
+.archive-year[open]>summary{border-bottom:1px solid var(--line)}
+.archive-year-content{padding:12px;background:#f8fafc}
+.archive-year-content .project-year-summary{margin:0 0 12px;padding:2px 6px}
+.project-detail[id],.archive-year[id]{scroll-margin-top:100px}
 </style>
 <link rel="stylesheet" href="/assets/cehn2t-accessibilite.css">
 </head>
@@ -1355,7 +1372,7 @@ footer{background:linear-gradient(90deg,#062c58,#0b3d73);color:#fff;padding-top:
         <h2>Chantiers scientifiques et perspectives</h2>
       </div>
       <p>
-        Les chantiers scientifiques du Centre visent à documenter les transformations contemporaines dans différents contextes et territoires. Les collectes, expérimentations et collaborations se construisent selon la maturité de chaque projet et les moyens mobilisables.
+        Les chantiers scientifiques du Centre d’études visent à documenter les transformations contemporaines dans différents contextes et territoires. Les collectes, expérimentations et collaborations se construisent selon la maturité de chaque projet et les moyens mobilisables.
       </p>
     </div>
 
@@ -1433,13 +1450,15 @@ footer{background:linear-gradient(90deg,#062c58,#0b3d73);color:#fff;padding-top:
       </div>
       <p>
         Le CEHN2T conçoit, expérimente et met en œuvre des actions à différents stades de réalisation.
-        Chaque carte indique son stade de réalisation. En 2026, les deux ateliers citoyens sur l’IA ont permis de former dix personnes, selon le bilan d’activité du Centre.
+        Chaque carte indique son stade de réalisation. Les réalisations des années écoulées sont conservées dans les archives, tandis que les projets actifs restent visibles.
       </p>
     </div>
 
-    <div class="project-accordions">
+    <p class="project-year-summary" data-bilan-year="2026">En 2026, les deux ateliers citoyens sur l’IA ont permis de former dix personnes, selon le bilan d’activité du Centre d’études.</p>
 
-      <details class="project-detail" id="atelier-claude-2026">
+    <div class="project-accordions" id="projects-current">
+
+      <details class="project-detail" id="atelier-claude-2026" data-completed-on="2026-12-11">
         <summary>
           <div class="summary-media">
             <img src="https://images.pexels.com/photos/3184436/pexels-photo-3184436.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Illustration d’un atelier collaboratif" loading="lazy">
@@ -1455,7 +1474,7 @@ footer{background:linear-gradient(90deg,#062c58,#0b3d73);color:#fff;padding-top:
         <div class="detail-content">
           <div class="detail-text">
             <p>Le 11 décembre 2026, le CEHN2T a animé un atelier à l’Université Populaire du Rhin, à Mulhouse, consacré à Claude et à l’usage responsable de l’intelligence artificielle.</p>
-            <p>Cette action s’inscrit dans la continuité des ateliers citoyens du Centre, associant découverte des outils numériques et réflexion sur leurs usages.</p>
+            <p>Cette action s’inscrit dans la continuité des ateliers citoyens du Centre d’études, associant découverte des outils numériques et réflexion sur leurs usages.</p>
           </div>
           <div class="detail-tags">
             <span>Claude</span>
@@ -1465,7 +1484,7 @@ footer{background:linear-gradient(90deg,#062c58,#0b3d73);color:#fff;padding-top:
         </div>
       </details>
 
-      <details class="project-detail" id="atelier-chatgpt-2026">
+      <details class="project-detail" id="atelier-chatgpt-2026" data-completed-on="2026-09-04">
         <summary>
           <div class="summary-media">
             <img src="https://images.pexels.com/photos/3184436/pexels-photo-3184436.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Illustration d’un atelier collaboratif" loading="lazy">
@@ -1656,6 +1675,13 @@ footer{background:linear-gradient(90deg,#062c58,#0b3d73);color:#fff;padding-top:
       </details>
 
     </div>
+
+    <section class="project-archive" id="archives-projets" aria-labelledby="archives-projets-title" hidden>
+      <p class="eyebrow">Historique et capitalisation</p>
+      <h2 id="archives-projets-title">Archives des réalisations</h2>
+      <p>Les actions réalisées sont conservées par année, de la plus récente à la plus ancienne.</p>
+      <div id="archive-years"></div>
+    </section>
   </div>
 </section>
 
@@ -1795,5 +1821,61 @@ footer{background:linear-gradient(90deg,#062c58,#0b3d73);color:#fff;padding-top:
 })();
 </script>
 
+
+<script>
+(function(){
+  // Seul un achèvement confirmé (date ISO + statut réalisé) permet l’archivage.
+  // Les projets en cours, prévus ou en attente restent visibles même si leur année est passée.
+  const current = document.getElementById('projects-current');
+  const archive = document.getElementById('archives-projets');
+  const years = document.getElementById('archive-years');
+  if (!current || !archive || !years) return;
+  const currentYear = Number(new Intl.DateTimeFormat('fr-FR',{year:'numeric',timeZone:'Europe/Paris'}).format(new Date()));
+  const groups = new Map();
+  for (const card of current.querySelectorAll('.project-detail[data-completed-on]')) {
+    if (!card.querySelector('.summary-status.done')) continue;
+    const date = card.dataset.completedOn;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
+    const year = Number(date.slice(0,4));
+    if (year >= currentYear) continue;
+    if (!groups.has(year)) groups.set(year, []);
+    groups.get(year).push(card);
+  }
+  if (!groups.size) return;
+  for (const year of Array.from(groups.keys()).sort((a,b)=>b-a)) {
+    const cards = groups.get(year).sort((a,b)=>b.dataset.completedOn.localeCompare(a.dataset.completedOn));
+    const section = document.createElement('details');
+    section.className = 'archive-year';
+    section.id = 'archives-' + year;
+    const summary = document.createElement('summary');
+    summary.textContent = year + ' · ' + cards.length + (cards.length === 1 ? ' réalisation' : ' réalisations');
+    const content = document.createElement('div');
+    content.className = 'archive-year-content';
+    const bilan = document.querySelector('[data-bilan-year="' + year + '"]');
+    if (bilan) content.append(bilan);
+    const list = document.createElement('div');
+    list.className = 'project-accordions';
+    list.append(...cards);
+    content.append(list);
+    section.append(summary,content);
+    years.append(section);
+  }
+  archive.hidden = false;
+  function revealLinkedCard(){
+    const hash = location.hash.slice(1);
+    if (!hash) return;
+    let id;
+    try { id = decodeURIComponent(hash); } catch { return; }
+    const target = document.getElementById(id);
+    if (!target || !archive.contains(target)) return;
+    const parent = target.closest('.archive-year');
+    if (parent) parent.open = true;
+    if (target.classList.contains('project-detail')) target.open = true;
+    requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));
+  }
+  revealLinkedCard();
+  window.addEventListener('hashchange',revealLinkedCard);
+})();
+</script>
 </body>
 </html>
