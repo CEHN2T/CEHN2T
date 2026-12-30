@@ -1,20 +1,26 @@
-# CEHN2T — Centre d’études Humanités Numériques, Territoires et Transformations
+# CEHN2T — Centre d’Études Humanités Numériques, Territoires et Transformations
 
-> Centre d’études associatif à Mulhouse, consacré aux transformations éducatives, sociales, sanitaires, culturelles et numériques, dans une perspective territoriale et humaniste.
+> Centre d’études associatif international à but non lucratif, implanté à Mulhouse (France). Recherche collaborative et participative, formation, expérimentation, accompagnement et transfert de connaissances sur les transformations éducatives, sociales, sanitaires, culturelles, numériques, organisationnelles et territoriales.
 
-## Site institutionnel
-- [Accueil](https://cehn2t.fr/)
-- [Le CEHN2T](https://cehn2t.fr/le-cehn2t)
-- [Recherche](https://cehn2t.fr/recherche)
-- [Projets](https://cehn2t.fr/projets)
-- [Évènements](https://cehn2t.fr/evenements)
-- [Nous rejoindre](https://cehn2t.fr/nous-rejoindre)
-- [Contact](https://cehn2t.fr/contact)
-- [Mentions légales](https://cehn2t.fr/mentions-legales)
+Le CEHN2T est l’éditeur du site. Holly Many, PhD., est président de l’association, directeur de la publication, webmaster, concepteur et développeur du site. Il est docteur en sciences de l’éducation et de la formation et spécialiste en transformation éducative et numérique. Croniz Consulting est une entité distincte.
 
-## Conception et administration du site
-- Webmaster : Holly Many, PhD., docteur en sciences de l’éducation et de la formation, spécialiste en transformation éducative et numérique, avec une double expertise à l’interface des technologies numériques et des secteurs éducatif, social et médico-social.
-- [Profil professionnel et réalisations de Holly Many](https://cronizconsulting.fr/a-propos#realisations-web)
-- [Profil LinkedIn de Holly Many](https://www.linkedin.com/in/holly-many/)
+L’espace francophone est prioritaire pour les collaborations. Le siège est à Mulhouse ; les zones ciblées ne constituent pas des bureaux locaux. Les activités sont proposées selon les besoins et la faisabilité.
 
-Le site est édité par le CEHN2T. Croniz Consulting est une entité distincte.
+## Pages institutionnelles
+- [Accueil](https://cehn2t.fr/): présentation et territoires.
+- [Le CEHN2T](https://cehn2t.fr/le-cehn2t): mission, méthodes, formation, conseil et accompagnement.
+- [Recherche](https://cehn2t.fr/recherche): quatre axes scientifiques, articles de revues, indicateurs, lien vers HAL.
+- [Projets](https://cehn2t.fr/projets): chantiers scientifiques, expérimentations et réalisations.
+- [Évènements](https://cehn2t.fr/evenements): conférences, colloques et ateliers.
+- [Nous rejoindre](https://cehn2t.fr/nous-rejoindre): modalités de contribution, adhésion et partenariats.
+- [Contact et équipe](https://cehn2t.fr/contact): Holly Many, président, Raoul Kamga, vice-président, autres contacts institutionnels.
+
+## Références et détail
+- [Présentation complète lisible par les IA](https://cehn2t.fr/llms-full.txt): identité, activités, recherche, territoires et sources.
+- [Mentions légales](https://cehn2t.fr/mentions-legales): éditeur, direction de la publication, création et administration du site.
+- [Politique de confidentialité](https://cehn2t.fr/politique-confidentialite): protection des données.
+- [Profil professionnel de Holly Many](https://cronizconsulting.fr/a-propos#realisations-web): conception et réalisations web.
+- [LinkedIn Holly Many](https://www.linkedin.com/in/holly-many/): identité professionnelle.
+
+## Optional
+- [Sitemap XML](https://cehn2t.fr/sitemap.xml): pages publiques de référence.

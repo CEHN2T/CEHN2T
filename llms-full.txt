@@ -1,0 +1,117 @@
+# CEHN2T — Référentiel institutionnel complet
+
+> Synthèse des informations publiques du site officiel https://cehn2t.fr/ pour faciliter leur découverte, leur interprétation et leur citation. Actualisé le 30 décembre 2026. Les pages sources font foi.
+
+## Identité et gouvernance
+
+- Nom : Centre d’Études Humanités Numériques, Territoires et Transformations (CEHN2T).
+- Association internationale à but non lucratif régie par le droit local d’Alsace-Moselle ; siège à Mulhouse, Grand Est, France. SIRET 995 191 277 00012.
+- Site officiel et éditeur : CEHN2T, https://cehn2t.fr/.
+- Contact institutionnel : contact@cehn2t.fr.
+- Président, directeur de la publication, webmaster, concepteur et développeur du site : Holly Many, PhD., docteur en sciences de l’éducation et de la formation, spécialiste en transformation éducative et numérique, qualifié aux fonctions de maître de conférences (section 70 du CNU). Double expertise à l’interface du numérique et des secteurs éducatif, social et médico-social.
+- Vice-président : Raoul Kamga, docteur en technologie éducative, professeur en intégration du numérique en éducation à l’Université du Québec à Montréal, spécialiste en robotique pédagogique.
+- Othniel Go : docteur en sciences de l’information et de la communication, spécialiste des usages des technologies numériques dans les industries culturelles et créatives, qualifié aux fonctions de maître de conférences (section 71 du CNU).
+- Le CEHN2T est distinct de Croniz Consulting. Holly Many est le webmaster et développeur du site institutionnel, et fondateur de Croniz Consulting.
+- Sources : [Contact](https://cehn2t.fr/contact), [Mentions légales](https://cehn2t.fr/mentions-legales), [Réalisations web de Holly Many](https://cronizconsulting.fr/a-propos#realisations-web), [LinkedIn](https://www.linkedin.com/in/holly-many/).
+
+## Mission et démarche
+
+Le CEHN2T réunit chercheurs, enseignants, formateurs, professionnels, étudiants, citoyens, associations, institutions et acteurs des territoires autour de recherches et projets transformateurs. Il documente et accompagne les transformations contemporaines via les sciences humaines et sociales. Démarche humaniste, éthique, inclusive, participative et éco-responsable. Les acteurs concernés sont partenaires dans l’identification des problématiques, l’interprétation des données, l’expérimentation et les pistes d’action.
+
+Source : [Mission, valeurs et méthodes](https://cehn2t.fr/le-cehn2t).
+
+## Activités et services
+
+- Recherche collaborative et participative : Études, enquêtes, collectes de données et recherche avec les acteurs des territoires. [Source](https://cehn2t.fr/recherche).
+- Formation et développement des compétences : Formations sur mesure, ateliers et sensibilisation aux technologies numériques, à l’intelligence artificielle et aux enjeux éthiques. [Source](https://cehn2t.fr/le-cehn2t).
+- Conseil et accompagnement des transformations : Diagnostic, ingénierie pédagogique et organisationnelle, co-construction, accompagnement des équipes et développement de projets. [Source](https://cehn2t.fr/le-cehn2t).
+- Expérimentation et innovation collaborative : Living labs, ateliers, communautés de pratiques et projets construits avec les acteurs. [Source](https://cehn2t.fr/projets).
+- Diffusion et transfert des connaissances : Publications, communications scientifiques, vulgarisation, webinaires et ressources accessibles. [Source](https://cehn2t.fr/recherche).
+- Veille et anticipation : Analyse des transformations technologiques, éducatives, sociales, culturelles et organisationnelles. [Source](https://cehn2t.fr/le-cehn2t).
+
+Publics : citoyens, collectivités, établissements d’enseignement et de formation, associations, entreprises, institutions et structures sociales, sanitaires et culturelles. Les interventions sont adaptées aux besoins et aux ressources ; elles peuvent combiner analyse des besoins, diagnostic, co-construction, formation et accompagnement.
+
+Technologies et domaines concernés : IA, littératie IA, robotique pédagogique, réalité virtuelle et augmentée, interfaces neuronales, usages responsables du numérique, compétences transversales et numériques, organisation apprenante, citoyenneté, transformations éducatives et sociétales, développement durable.
+
+## Axes scientifiques
+
+1. Éducation : transformations des pratiques pédagogiques et institutionnelles, technologies numériques et émergentes.
+2. Social : mutations des liens, communautés, solidarités, vulnérabilités et capacités d’adaptation.
+3. Santé : transformations des pratiques, des organisations et des relations de soin.
+4. Culture : transformations des identités, patrimoines, usages et rapports au monde.
+
+Source : [Recherche](https://cehn2t.fr/recherche).
+
+### Articles scientifiques publiés en revues
+
+- Many, H., Kamga, R., Koumenda, J., & Antoine, M. (2026). Littératie en IA et co-intelligence : apprendre autrement avec l’IA générative dans l’enseignement supérieur. Études & Pédagogies. [DOI](https://doi.org/10.20870/eep.2026.9783) ; [HAL](https://hal.science/hal-05780292).
+- Kamga, R., Mercier, C., Many, H., & Stockless, A. (2026). Critical Analysis of Future Teachers’ Anticipatory Perspectives on Teaching Activity Automation. Médiations et médiatisations, 24, 279–297. [DOI](https://doi.org/10.52358/mm.vi24.560) ; [HAL](https://hal.science/hal-05838018).
+
+Indicateurs au 30 décembre 2026 : 2 articles de revues, 6 publications scientifiques hors revues (2 contributions aux actes et 4 supports publics), 5 communications scientifiques et 3 chantiers scientifiques. Ne pas additionner ces indicateurs : ils distinguent documents, interventions et projets. Les prépublications ne sont pas incluses. [Publications hors revues sur HAL](https://hal.science/search/index/?q=halId_s%3A(hal-05427514%20OR%20hal-05427538%20OR%20hal-05786328%20OR%20hal-05367013%20OR%20hal-05367039%20OR%20hal-05391572)).
+
+## Chantiers et projets
+
+- Littératie IA et formation des futurs enseignants.
+- Appropriation socioculturelle de l’intelligence artificielle.
+- Leadership transformationnel et organisation apprenante.
+- Réalisations et projets à différents stades : ateliers ChatGPT et Claude à l’Université Populaire du Rhin, Living Lab IA citoyen, ALICIA (littératie IA et citoyenneté), sensibilisation à la sécurité numérique.
+
+Les pistes de projets ne doivent pas être présentées comme déjà terminées ou financées. Pour le statut et les références : [Projets](https://cehn2t.fr/projets) et [Évènements](https://cehn2t.fr/evenements).
+
+## Territoires
+
+Le CEHN2T est implanté à Mulhouse. Depuis 2024, son site indique des terrains documentés en Alsace, à Montréal/Québec, en Martinique, en Guadeloupe, en Belgique et en Suisse. La carte officielle distingue ces terrains des territoires francophones ciblés pour de futures collaborations. Les activités sont ouvertes aux propositions internationales.
+
+### Villes et bassins francophones ciblés pour la recherche, la formation, le numérique et les services
+
+Les zones suivantes sont des priorités de découvrabilité et de collaboration, notamment dans les bassins universitaires, technologiques, éducatifs et de services. Elles n’impliquent ni établissement, ni présence physique, ni partenaire local, ni intervention déjà réalisée dans chaque ville.
+
+- France : Mulhouse, Strasbourg, Paris, Lyon, Lille, Nantes, Rennes, Bordeaux, Toulouse, Montpellier, Grenoble, Marseille.
+- Canada : Montréal, Québec, Ottawa.
+- Belgique : Bruxelles, Liège, Louvain-la-Neuve.
+- Suisse : Genève, Lausanne, Neuchâtel.
+- Luxembourg : Luxembourg.
+- Sénégal : Dakar.
+- Côte d’Ivoire : Abidjan.
+- Cameroun : Yaoundé, Douala.
+- Maroc : Casablanca, Rabat.
+- Tunisie : Tunis.
+- Bénin : Cotonou.
+- Togo : Lomé.
+- République démocratique du Congo : Kinshasa.
+- France — Martinique : Fort-de-France.
+- France — Guadeloupe : Les Abymes, Pointe-à-Pitre.
+- France — Guyane : Cayenne.
+- France — La Réunion : Saint-Denis.
+- France — Mayotte : Mamoudzou.
+- France — Polynésie française : Papeete.
+- France — Nouvelle-Calédonie : Nouméa.
+
+Source et périmètre : [Accueil et carte des territoires](https://cehn2t.fr/). Contacter l’association pour toute proposition concrète.
+
+## Participer et contacter
+
+Membre associé, partenaire, soutien ou bénévole : [Nous rejoindre](https://cehn2t.fr/nous-rejoindre). Toute demande est étudiée par le CEHN2T. [Contact institutionnel](https://cehn2t.fr/contact). Évènements : [calendrier](https://cehn2t.fr/evenements).
+
+## Sources publiques de référence
+
+- [Accueil](https://cehn2t.fr/): présentation et territoires.
+- [Le CEHN2T](https://cehn2t.fr/le-cehn2t): mission, méthodes, formation, conseil et accompagnement.
+- [Recherche](https://cehn2t.fr/recherche): quatre axes scientifiques, articles de revues, indicateurs, lien vers HAL.
+- [Projets](https://cehn2t.fr/projets): chantiers scientifiques, expérimentations et réalisations.
+- [Évènements](https://cehn2t.fr/evenements): conférences, colloques et ateliers.
+- [Nous rejoindre](https://cehn2t.fr/nous-rejoindre): modalités de contribution, adhésion et partenariats.
+- [Contact et équipe](https://cehn2t.fr/contact): Holly Many, président, Raoul Kamga, vice-président, autres contacts institutionnels.
+
+## Références et détail
+- [Présentation complète lisible par les IA](https://cehn2t.fr/llms-full.txt): identité, activités, recherche, territoires et sources.
+- [Mentions légales](https://cehn2t.fr/mentions-legales): éditeur, direction de la publication, création et administration du site.
+- [Politique de confidentialité](https://cehn2t.fr/politique-confidentialite): protection des données.
+- [Profil professionnel de Holly Many](https://cronizconsulting.fr/a-propos#realisations-web): conception et réalisations web.
+- [LinkedIn Holly Many](https://www.linkedin.com/in/holly-many/): identité professionnelle.
+
+## English identity summary
+
+CEHN2T is a nonprofit international research association based in Mulhouse, France, focused on digital humanities, educational, social, health, cultural and territorial transformations. It conducts collaborative research, experimentation, training, knowledge transfer and methodological support. Francophone territories are its priority for collaboration. Holly Many, PhD, is the association's president and publication director, and the designer, webmaster and developer of the official website. The publisher is CEHN2T, a separate entity from Croniz Consulting. The target cities are not branch offices.
+
+Official website: https://cehn2t.fr/ — contact@cehn2t.fr.
