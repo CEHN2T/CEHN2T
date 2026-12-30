@@ -1818,6 +1818,7 @@ details[open] > summary .research-toggle::before{content:"−"}
 
 
 /* Références et ventilation des indicateurs de recherche */
+.metric-odometer { width:max-content; min-width:1.08em; }
 .metric-cell small { color:#53687b; font-size:10px; line-height:1.32; overflow-wrap:anywhere; }
 .metric-detail-link { margin-top:5px; font-size:10px; line-height:1.3; font-weight:700; color:var(--blue); text-decoration:underline; text-underline-offset:2px; overflow-wrap:anywhere; }
 .metric-detail-link:focus-visible { outline:2px solid var(--blue); outline-offset:3px; }
@@ -1831,7 +1832,10 @@ details[open] > summary .research-toggle::before{content:"−"}
 .publication-diffusion { margin:20px 0 0; border-top:1px solid var(--line); padding-top:12px; }
 .publication-diffusion summary { color:var(--blue); cursor:pointer; font-weight:800; font-size:14px; }
 .publication-diffusion > p { margin:8px 0 0; font-size:12px; }
-#publication-title, #communications-title { scroll-margin-top:100px; }
+#publication-title, #articles-title, #publications-hors-revues-title, #communications-title { scroll-margin-top:100px; }
+.hal-publications .publication-subcategory { margin:13px 0 7px; color:var(--blue); font-size:14px; }
+.hal-publications .publication-method { font-size:12px; margin:9px 0; line-height:1.55; }
+@media (min-width:901px) { .signage-wall { grid-template-rows:minmax(390px,auto) 76px; } }
 
 /* Réseaux sociaux — harmonisés avec l’index validé */
 .footer-main{
@@ -2501,23 +2505,24 @@ details[open] > summary .research-toggle::before{content:"−"}
          INDICATEURS
          ========================================================= -->
     <div class="metrics-screen">
-      <article class="metric-cell" data-target="4">
-        <span class="metric-code">PUBLICATIONS</span>
-        <div class="metric-odometer" role="img" aria-label="4">
-          <div class="metric-odometer-track" aria-hidden="true"><div class="metric-odometer-digit">4</div></div>
+      <article class="metric-cell" data-target="2">
+        <span class="metric-code">ARTICLES</span>
+        <div class="metric-odometer" role="img" aria-label="2">
+          <div class="metric-odometer-track" aria-hidden="true"><div class="metric-odometer-digit">2</div></div>
         </div>
-        <p>publications recensées</p>
-        <small>2 articles de revue · 2 contributions à des actes</small>
-        <a class="metric-detail-link" href="#publication-title">Voir les références →</a>
+        <p>articles scientifiques</p>
+        <small>Publiés dans des revues scientifiques</small>
+        <a class="metric-detail-link" href="#articles-title">Voir les articles →</a>
       </article>
 
-      <article class="metric-cell" data-target="1">
+      <article class="metric-cell" data-target="10">
         <span class="metric-code">PUBLICATIONS</span>
-        <div class="metric-odometer" role="img" aria-label="1">
-          <div class="metric-odometer-track" aria-hidden="true"><div class="metric-odometer-digit">1</div></div>
+        <div class="metric-odometer" role="img" aria-label="10">
+          <div class="metric-odometer-track" aria-hidden="true"><div class="metric-odometer-digit">10</div></div>
         </div>
-        <p>article en révision</p>
-        <small>Recensé au bilan du 18 décembre 2026</small>
+        <p>publications scientifiques</p>
+        <small>Hors revues : 2 actes · 4 prépublications · 4 supports</small>
+        <a class="metric-detail-link" href="#publications-hors-revues-title">Voir les documents →</a>
       </article>
 
       <article class="metric-cell" data-target="5">
@@ -2526,8 +2531,8 @@ details[open] > summary .research-toggle::before{content:"−"}
           <div class="metric-odometer-track" aria-hidden="true"><div class="metric-odometer-digit">5</div></div>
         </div>
         <p>communications scientifiques</p>
-        <small>Colloques et conférences depuis 2025</small>
-        <a class="metric-detail-link" href="#communications-title">Voir les communications →</a>
+        <small>Interventions en colloques et conférences</small>
+        <a class="metric-detail-link" href="#communications-title">Voir les interventions →</a>
       </article>
 
       <article class="metric-cell metric-cell--project" data-target="3">
@@ -2570,7 +2575,7 @@ details[open] > summary .research-toggle::before{content:"−"}
     </div>
 
   </div>
-    <p class="metrics-source">Bilan au 30 décembre 2026 des travaux collectifs engagés en 2025 et poursuivis par le CEHN2T. Sources : notices HAL, bilan d’activité et <a href="/projets">chantiers scientifiques</a>. Les articles en révision et les prépublications ne sont pas assimilés aux articles de revue publiés. Les indicateurs de diffusion et de publication ne s’additionnent pas : une communication peut donner lieu à une contribution publiée dans des actes.</p>
+    <p class="metrics-source">Bilan au 30 décembre 2026 des productions et interventions recensées pour le CEHN2T depuis 2025 (documents antérieurs à 2025 non comptés). Les articles scientifiques désignent uniquement les articles dans des revues. Les publications scientifiques regroupent les documents diffusés publiquement hors revues (actes, prépublications et supports). Les communications comptent les interventions, pas les documents : une intervention peut aussi donner lieu à un support ou à un texte publié. Sources : notices et fichiers HAL, bilan d’activité et <a href="/projets">chantiers scientifiques</a>. Un manuscrit en révision est recensé au bilan du 18 décembre 2026.</p>
   </section>
 
 <section class="approach compact-approach">
@@ -3086,9 +3091,9 @@ details[open] > summary .research-toggle::before{content:"−"}
 
 <section class="hal-publications" aria-labelledby="publication-title">
   <div class="wrap">
-    <h2 id="publication-title">Publications scientifiques</h2>
-    <p>Quatre publications scientifiques recensées dans le cadre des travaux collectifs du CEHN2T, distinguées selon leur type. Les contributions aux actes sont identifiées comme communications publiées dans les métadonnées HAL ; elles ne sont pas des articles de revue.</p>
-    <h3 class="publication-category">Articles dans des revues (2)</h3>
+    <h2 id="publication-title">Production et diffusion scientifiques</h2>
+    <p>Les références ci-dessous distinguent les articles de revue, les documents scientifiques diffusés publiquement hors revues et les interventions scientifiques. Les notices sans document public vérifié et les doublons de dépôt ne sont pas comptés comme publications.</p>
+    <h3 class="publication-category" id="articles-title">Articles scientifiques (2)</h3>
     <ul class="publication-list">
       <li><strong>Littératie en IA et co-intelligence : apprendre autrement avec l’IA générative dans l’enseignement supérieur</strong>
         <p>Many, H., Kamga, R., Koumenda, J., &amp; Antoine, M. (2026). <em>Études &amp; Pédagogies.</em></p>
@@ -3101,7 +3106,8 @@ details[open] > summary .research-toggle::before{content:"−"}
         <a href="https://hal.science/hal-05838018">Notice HAL</a>
       </li>
     </ul>
-    <h3 class="publication-category">Contributions aux actes de colloque (2)</h3>
+    <h3 class="publication-category" id="publications-hors-revues-title">Publications scientifiques hors revues (10)</h3>
+    <h4 class="publication-subcategory">Contributions aux actes de colloque (2)</h4>
     <ul class="publication-list">
       <li><strong>L’IA en formation des enseignants : éthique, littératie et reconfigurations professionnelles dans trois contextes francophones</strong>
         <p>Many, H., Kamga, R., Koumenda, J., Antoine, M., &amp; Shvetsova, M. (2025). Communication publiée dans les actes du colloque RUFIFESE, Dakar, 7 novembre 2025.</p>
@@ -3114,11 +3120,51 @@ details[open] > summary .research-toggle::before{content:"−"}
         <a href="https://hal.science/hal-05427538v1">Texte déposé sur HAL (2026)</a>
       </li>
     </ul>
+    <h4 class="publication-subcategory">Prépublications et documents de travail (4)</h4>
+    <ul class="publication-list">
+      <li><strong>From Embodied Mediation to Capability Development: Reconceptualising Pedagogical Transformation in Higher Education A Seven-Year Longitudinal Study (2018-2025)</strong>
+        <p>Many, H. (2026). Prépublication, non publiée en revue sous cette référence.</p>
+        <a href="https://hal.science/hal-05520327v1">Document sur HAL</a>
+      </li>
+      <li><strong>Tenir dans un monde en transformation : la résilience communautaire comme cadre pour penser les sociétés numériques</strong>
+        <p>Many, H., &amp; Ngnafeu, M. (2026). Document de travail.</p>
+        <a href="https://hal.science/hal-05539980v1">Document sur HAL</a>
+      </li>
+      <li><strong>From Automaton to Cognitive Partner: Transforming Learning Postures with Generative AI in Higher Education</strong>
+        <p>Many, H., Kamga Kouamkam, R., Koumenda, J., &amp; Antoine, M. (2026). Version prépublication diffusée hors revue.</p>
+        <a href="https://uha.hal.science/hal-05519715v1">Document sur HAL</a>
+      </li>
+      <li><strong>Between Relief and Dispossession: A Critical Approach to Projected Uses of AI in Teaching Work</strong>
+        <p>Kamga Kouamkam, R., Many, H., Mercier, C., &amp; Stockless, A. (2026). Version prépublication diffusée hors revue.</p>
+        <a href="https://hal.science/hal-05520180v2">Document sur HAL</a>
+      </li>
+    </ul>
+    <h4 class="publication-subcategory">Supports de communication diffusés (4)</h4>
+    <ul class="publication-list">
+      <li><strong>Appropriations culturelles de l’IA dans la formation des futurs enseignants : Regards contrastés sur la littératie IA au Québec, en Martinique et en France</strong>
+        <p>Many, H., Kamga Kouamkam, R., Koumenda, J., Antoine, M., &amp; Go, O. H. B. (2026). Support de présentation, JRE-RIICLAS, Guadeloupe.</p>
+        <a href="https://hal.science/hal-05786328v1">Support sur HAL</a>
+      </li>
+      <li><strong>IA et éducation : une même révolution, des visions multiples</strong>
+        <p>Many, H., Kamga, R., &amp; Koumenda, J. (2025). Support de conférence, Université populaire de Mulhouse.</p>
+        <a href="https://hal.science/hal-05367013v1">Support sur HAL</a>
+      </li>
+      <li><strong>Étude exploratoire sur les usages, l’adoption de l’intelligence artificielle générative par les professionnels de l’éducation en formation initiale dans des territoires francophones</strong>
+        <p>Koumenda, J., Many, H., Kamga, R., &amp; Antoine, M. (2025). Support de présentation au colloque ROC, document distinct du texte des actes.</p>
+        <a href="https://hal.science/hal-05367039v1">Support sur HAL</a>
+      </li>
+      <li><strong>L’intelligence artificielle s’invite dans nos pratiques professionnelles. Mais comment en tirer le meilleur parti tout en respectant nos ressources et nos valeurs ?</strong>
+        <p>Many, H., Kamga Kouamkam, R., &amp; Koumenda, J. (2025). Support de table ronde, Mois de l’innovation dans le secteur public, Mulhouse.</p>
+        <a href="https://hal.science/hal-05391572v1">Notice HAL</a>
+        <a href="https://hal.science/hal-05391572/file/Table%20ronde%20M2A%202025.pptx.pdf">Support (PDF)</a>
+      </li>
+    </ul>
+    <p class="publication-method">Le décompte des documents hors revues inclut les versions de prépublication rendues publiques, en tant que documents distincts des versions parues en revue. Les notices et fichiers en double d'un même document ne constituent pas des publications supplémentaires.</p>
     <details class="publication-diffusion" id="communications">
       <summary id="communications-title">Communications scientifiques recensées (5)</summary>
-      <p>Les deux communications ayant donné lieu à des actes sont comptées ici comme interventions, et une seule fois chacune parmi les publications.</p>
+      <p>Chaque intervention est comptée une fois. Les textes ou supports rendus publics sont également recensés dans les publications hors revues, car il s’agit d’un indicateur distinct.</p>
       <ul class="publication-list">
-        <li><strong>Appropriations culturelles de l’IA dans la formation des futurs enseignants : Regards contrastés sur la littératie IA au Québec, en Martinique et en France</strong><p>Many, H., Kamga Kouamkam, R., Koumenda, J., Antoine, M., &amp; Go, O. H. B. (2026). JRE-RIICLAS, Guadeloupe, octobre 2026. Communication référencée sur HAL ; publication dans des actes non indiquée.</p><a href="https://hal.science/hal-05786328v1">Notice HAL</a></li>
+        <li><strong>Appropriations culturelles de l’IA dans la formation des futurs enseignants : Regards contrastés sur la littératie IA au Québec, en Martinique et en France</strong><p>Many, H., Kamga Kouamkam, R., Koumenda, J., Antoine, M., &amp; Go, O. H. B. (2026). JRE-RIICLAS, Guadeloupe, octobre 2026. Intervention scientifique ; support de présentation diffusé sur HAL.</p><a href="https://hal.science/hal-05786328v1">Notice HAL</a></li>
         <li><strong>Colloque international AIPDP</strong><p>Ottawa, mai 2026.</p></li>
         <li><strong>Science et Société : IA et éducation, une même révolution, des visions multiples</strong><p>Mulhouse, novembre 2025.</p><a href="https://hal.science/hal-05367013v1">Notice HAL</a></li>
         <li><strong>Colloque RUFIFESE</strong><p>Dakar, novembre 2025. Contribution aux actes répertoriée ci-dessus.</p></li>
@@ -3504,6 +3550,9 @@ details[open] > summary .research-toggle::before{content:"−"}
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       return;
     }
+    if (target >= 10) {
+      digits += '<div class="metric-odometer-digit">' + target + '</div>';
+    }
     track.innerHTML = digits;
 
     const firstDigit =
@@ -3520,9 +3569,7 @@ details[open] > summary .research-toggle::before{content:"−"}
         .getBoundingClientRect()
         .height;
 
-    const finalIndex =
-      (repeats - 1) * 10 +
-      target;
+    const finalIndex = target >= 10 ? repeats * 10 : (repeats - 1) * 10 + target;
 
     track.style.transition =
       'none';
